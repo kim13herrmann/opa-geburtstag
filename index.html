@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Opa!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="profile-container">
+        <img id="header-profile-img" src="img/opaportrait.png" alt="Opa Jörk">
+    </div>
+    <h1>OPA JÖRK</h1>
+    <h2 class="subtitle">Herzlichen Glückwunsch zum 70. Geburtstag!</h2>
+</header>
+
+<div class="stats-container">
+    <div class="stat-item">
+        <span id="stat-days">613.608</span>
+        <label>Tage Lebenserfahrung</label>
+    </div>
+    <div class="stat-item">
+        <span id="stat-hours">25.567</span>
+        <label>Stunden Abenteuer</label>
+    </div>
+    <div class="stat-item">
+        <span id="stat-minutes">36.816.480</span>
+        <label>Minuten voller Glück</label>
+    </div>
+</div>
+
+<main class="timeline">
+    <!-- 1950er - 60er -70er  -->
+    <div class="decade-header">1950er, 60er und 70er</div>
+    <section class="decade-card">
+        <h3>Kindheit & frühe Jahre</h3>
+        <p>Hier hat alles angefangen. Aufgewachsen in einer ganz anderen Zeit,
+            mit vielen einfachen, aber besonderen Momenten.</p>
+
+        <div class="photo-slider-wrapper">
+            <button class="nav-btn" onclick="prevPhotoSlide(this)">&#10094;</button>
+            <div class="photo-slider">
+                <div class="photo-track">
+                    <div class="photo-item"><img src="img/opababyfoto.jpeg"></div>
+                    <div class="photo-item"><img src="img/opakleinkindfoto.jpeg"></div>
+                    <div class="photo-item"><img src="img/geschwister60er.jpeg"></div>
+                    <div class="photo-item"><img src="img/uromauropa.png"></div>
+                </div>
+            </div>
+            <button class="nav-btn" onclick="nextPhotoSlide(this)">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- 1980er und 90er -->
+    <div class="decade-header">1980er und 90er</div>
+    <section class="decade-card">
+        <h3>die jungen Jahre</h3>
+        <p>Die Zeit von Arbeit, Freunden und vielen Erlebnissen.
+            Viel unterwegs, viel erlebt und immer was los.</p>
+
+        <div class="photo-slider-wrapper">
+            <button class="nav-btn" onclick="prevPhotoSlide(this)">&#10094;</button>
+            <div class="photo-slider">
+                <div class="photo-track">
+                    <div class="photo-item"><img src="img/geschwister70er.jpeg"></div>
+                    <div class="photo-item"><img src="img/Uropa.jpeg"></div>
+                    <div class="photo-item"><img src="img/steffmamaopa.JPG"></div>
+                    <div class="photo-item"><img src="img/opa80er.png"></div>
+                </div>
+            </div>
+            <button class="nav-btn" onclick="nextPhotoSlide(this)">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- 2000er und 2010er -->
+    <div class="decade-header">2000er und 2010er</div>
+    <section class="decade-card">
+        <h3>Familie & Zusammenhalt</h3>
+        <p> Die Familie steht im Mittelpunkt.
+            Eine menge Erinnerungen, gemeinsame Zeiten all das, was uns bis heute verbindet.</p>
+
+        <div class="photo-slider-wrapper">
+            <button class="nav-btn" onclick="prevPhotoSlide(this)">&#10094;</button>
+            <div class="photo-slider">
+                <div class="photo-track">
+                    <div class="photo-item"><img src="img/opa2000er.jpeg"></div>
+                    <div class="photo-item"><img src="img/opabauecke.png"></div>
+                    <div class="photo-item"><img src="img/routeMoniOpa.jpeg"></div>
+                    <div class="photo-item"><img src="img/geschwisterHeute.jpeg"></div>
+                    <div class="photo-item"><img src="img/opafirmenlauf.png"></div>
+                </div>
+            </div>
+            <button class="nav-btn" onclick="nextPhotoSlide(this)">&#10095;</button>
+        </div>
+    </section>
+
+
+    <!-- Heute -->
+    <div class="decade-header" style="color: rgba(217, 119, 6, 0.25);">Heute</div>
+    <section class="decade-card" style="border-top: 5px solid var(--accent);">
+        <h3>Gemeinsame Zeit heute</h3>
+        <p>70 Jahre Erfahrung, Humor und Liebe. Danke für alles, was du für uns bist und was du uns mitgegeben hast.</p>
+
+        <div class="photo-slider-wrapper">
+            <button class="nav-btn" onclick="prevPhotoSlide(this)">&#10094;</button>
+            <div class="photo-slider">
+                <div class="photo-track">
+                    <div class="photo-item"><img src="img/opauropa.jpeg"></div>
+                    <div class="photo-item"><img src="img/opagitta.jpeg"></div>
+                    <div class="photo-item"><img src="img/opamonimama.jpeg"></div>
+                    <div class="photo-item"><img src="img/opakim18.jpeg"></div>
+                    <div class="photo-item"><img src="img/mamaopaHeute.jpeg"></div>
+                    <div class="photo-item"><img src="img/opammhamburg.jpeg"></div>
+                </div>
+            </div>
+            <button class="nav-btn" onclick="nextPhotoSlide(this)">&#10095;</button>
+        </div>
+    </section>
+</main>
+
+<section class="widmungen-section">
+    <h2>Wünsche an dich:</h2>
+    <div class="slider-wrapper">
+        <button class="nav-btn" onclick="prevSlide()">&#10094;</button>
+        <div class="slider-container">
+            <div class="slide active">
+                <p class="quote-text">"Lieber Opa,<br>
+                    70 Jahre voller Erinnerungen, Erfahrungen und Geschichten und ich bin sehr dankbar, ein Teil davon zu sein. Du bist für mich ein Vorbild, ein Zuhörer und ein toller Opa.
+                    <br>
+                    Danke für all die Zeit, die du mir geschenkt hast, für deine Geduld und deine Unterstützung. Ich wünsche dir von Herzen Gesundheit, Glück und noch viele schöne Momente.
+                    <br>
+                    Schön, dass es dich gibt!"</p>
+                <p class="quote-author">— Dein Lieblingsenkelchen</p>
+            </div>
+            <div class="slide">
+                <p class="quote-text">"Danke, dass du nicht nur Papa bist sondern mein Unterstützer. Du warst immer meine größte Stütze und mein größtes Vorbild.
+                    Ich hoffe, dein Tag ist genauso besonders wie du! Papa, du hast mein Leben mit Liebe, Lachen und Weisheit erfüllt.
+                    Ich bin so dankbar dich an meiner Seite zu haben. Happy Birthday!"</p>
+                <p class="quote-author">- Nicole</p>
+            </div>
+            <div class="slide">
+                <p class="quote-text">""</p>
+                <p class="quote-author">— Moni</p>
+            </div>
+        </div>
+        <button class="nav-btn" onclick="nextSlide()">&#10095;</button>
+    </div>
+</section>
+
+
+<section class="final-words">
+    <div class="final-heart">❤</div>
+    <h2>Alles Gute zum 70. Geburtstag!</h2>
+    <p>
+        Lieber Opa, dieses kleine digitale Album ist nur ein Bruchteil all der schönen Momente,
+        die wir mit dir teilen durften. Wir freuen uns auf die nächsten Jahre mit dir!
+    </p>
+</section>
+<div class="container-img">
+    <div class="familie-img"><img src="img/familie18gebkim.jpeg" alt="familie"></div>
+</div>
+
+
+<div id="modal" onclick="this.style.display='none'">
+    <img id="modal-img" src="" alt="Großansicht">
+</div>
+
+<footer>
+    <h4>Mit <span class="heart">❤</span> programmiert vom Lieblingsenkelchen</h4>
+</footer>
+
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+        slides[currentSlide].classList.remove('active');
+        currentSlide = (index + slides.length) % slides.length;
+        slides[currentSlide].classList.add('active');
+    }
+
+    function nextSlide() { showSlide(currentSlide + 1); }
+    function prevSlide() { showSlide(currentSlide - 1); }
+
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === "Escape") document.getElementById('modal').style.display = 'none';
+        if (e.key === "ArrowRight") nextSlide();
+        if (e.key === "ArrowLeft") prevSlide();
+    });
+
+
+    // ===== FOTO SLIDER =====
+
+    function nextPhotoSlide(btn) {
+        const track = btn.parentElement.querySelector('.photo-track');
+        const items = track.children;
+        const itemWidth = items[0].offsetWidth;
+
+        let current = track.dataset.index ? parseInt(track.dataset.index) : 0;
+        if (current < items.length - 2) {
+            current++;
+            track.style.transform = `translateX(-${current * itemWidth}px)`;
+            track.dataset.index = current;
+        }
+
+    }
+
+    function prevPhotoSlide(btn) {
+        const track = btn.parentElement.querySelector('.photo-track');
+        const items = track.children;
+        const itemWidth = items[0].offsetWidth;
+
+        let current = track.dataset.index ? parseInt(track.dataset.index) : 0;
+        if (current > 0) {
+            current--;
+            track.style.transform = `translateX(-${current * itemWidth}px)`;
+            track.dataset.index = current;
+        }
+
+    }
+</script>
+
+</body>
+</html>
+

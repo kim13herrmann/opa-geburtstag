@@ -1,0 +1,323 @@
+:root {
+    --primary: #b45309;
+    --primary-dark: #78350f;
+    --secondary: #475569;
+    --bg: #fdfcfb;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --accent: #d97706;
+    --year-label: rgba(30, 41, 59, 0.15);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #fef3c7;
+    padding: 100px 20px 140px;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.profile-container {
+    width: 300px;
+    height: 300px;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    border: 8px solid rgba(180, 83, 9, 0.3);
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    background-color: #334155;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-weight: 900;
+}
+
+.subtitle {
+    font-style: italic;
+    opacity: 0.9;
+    font-size: 1.8rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.stats-container {
+    max-width: 850px;
+    margin: -60px auto 40px;
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    text-align: center;
+    z-index: 10;
+    position: relative;
+    border: 1px solid #f1f5f9;
+}
+
+.stat-item span {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.stat-item label {
+    font-size: 0.85rem;
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.timeline {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+
+.decade-header {
+    font-size: 5rem;
+    font-weight: bold;
+    color: var(--year-label);
+    font-family: 'Times New Roman', serif;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    user-select: none;
+    line-height: 1;
+}
+
+.decade-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 40px;
+    margin-bottom: 80px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    position: relative;
+    border: 1px solid rgba(0,0,0,0.03);
+}
+
+.decade-card h3 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #0f172a;
+    border-bottom: 2px solid var(--primary);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+
+.photo-slider-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.photo-slider {
+    overflow: hidden;
+    width: 100%;
+}
+
+.photo-track {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.photo-item {
+    min-width: 50%; /* 👉 genau 2 Bilder sichtbar */
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.photo-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.photo-item img:hover {
+    transform: scale(1.03);
+}
+
+/* Buttons */
+
+.nav-btn {
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    font-size: 22px;
+    padding: 10px 14px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+
+/* Widmungen Slider */
+.widmungen-section {
+    background: #1e293b;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.widmungen-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #fef3c7;
+}
+
+.slider-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.slider-container {
+    flex: 1;
+    position: relative;
+    height: 250px;
+    margin: 0 20px;
+}
+
+.slide {
+    position: absolute;
+    top: 0; left: 0; width: 100%;
+    opacity: 0; visibility: hidden;
+    transition: opacity 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.slide.active { opacity: 1; visibility: visible; }
+
+.quote-text { font-size: 1.4rem; font-style: italic; margin-bottom: 20px; }
+.quote-author { font-weight: bold; color: var(--accent); text-transform: uppercase; }
+
+.nav-btn {
+    background: rgba(180, 83, 9, 0.2);
+    border: 2px solid var(--primary);
+    color: white;
+    width: 50px; height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.5rem;
+    transition: background 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-btn:hover { background: var(--primary); }
+
+.container-img {
+    display: flex;
+    justify-content: center;
+}
+
+.familie-img img {
+    width: 400px;
+    height: auto;
+}
+
+/* Image Modal */
+#modal {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#modal img { max-width: 90%; max-height: 85vh; border: 10px solid white; border-radius: 5px; }
+
+
+.final-words {
+    background-color: var(--card-bg);
+    padding: 100px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.final-heart {
+    font-size: 5rem;
+    color: #ef4444; /* Ein schönes Rot für das Herz */
+    margin-bottom: 10px;
+}
+
+.final-words h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #0f172a;
+    margin-bottom: 10px;
+    font-family: sans-serif; /* Moderner Look wie im Bild */
+}
+
+.final-words p {
+    font-size: 1.5rem;
+    color: #64748b;
+    max-width: 800px;
+    line-height: 1.4;
+    font-family: sans-serif;
+}
+
+
+footer {
+    text-align: center;
+    padding: 60px 20px;
+    background: var(--bg);
+    color: var(--secondary);
+    border-top: 1px solid #e2e8f0;
+}
+
+.heart { color: #b45309; display: inline-block; animation: beat 1.2s infinite alternate; }
+@keyframes beat { to { transform: scale(1.3); } }
+
+@media (max-width: 768px) {
+    .decade-header { font-size: 3.5rem; }
+    header h1 { font-size: 2.2rem; }
+    .stats-container { flex-direction: column; gap: 20px; }
+}
